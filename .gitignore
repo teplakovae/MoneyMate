@@ -1,0 +1,24 @@
+# Android / Gradle
+*.iml
+.gradle/
+.kotlin/
+build/
+*/build/
+local.properties
+
+# Android Studio
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Backend
+kid_finance-backend/node_modules/
+kid_finance-backend/.env
+kid_finance-backend/.env.local
+kid_finance-backend/.env.development
+kid_finance-backend/.env.production
+
+# OS
+.DS_Store
+Thumbs.db

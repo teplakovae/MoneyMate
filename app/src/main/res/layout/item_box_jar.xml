@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:padding="2dp">
+
+    <ImageView
+        android:id="@+id/ivJar"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center_horizontal|top"
+        android:layout_marginTop="6dp"
+        android:src="@drawable/img_jar_box"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/tvJarTitle"
+        android:layout_width="74dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="76dp"
+        android:gravity="center"
+        android:maxLines="2"
+        android:text="Цель"
+        android:textColor="@color/mm_purple"
+        android:textSize="10sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvJarBalance"
+        android:layout_width="74dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="6dp"
+        android:gravity="center"
+        android:text="0"
+        android:textColor="@color/mm_purple"
+        android:textSize="10sp" />
+
+</FrameLayout>

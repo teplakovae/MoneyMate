@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mm_purple"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/btnBack"
+        android:layout_width="36dp"
+        android:layout_height="46dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="←"
+        android:textColor="@color/mm_yellow"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Выбери себе друга"
+        android:textAlignment="center"
+        android:textColor="@color/mm_yellow"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <GridLayout
+        android:id="@+id/catsGrid"
+        android:layout_width="355dp"
+        android:layout_height="533dp"
+        android:layout_marginTop="36dp"
+        android:alignmentMode="alignMargins"
+        android:columnCount="2"
+        android:rowCount="3"
+        android:useDefaultMargins="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle">
+
+        <ImageView
+            android:id="@+id/cat1View"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:layout_row="0"
+            android:layout_column="0"
+            android:contentDescription="@null"
+            android:padding="-20dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cat1" />
+
+        <ImageView
+            android:id="@+id/cat2View"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:contentDescription="@null"
+            android:padding="-20dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cat2" />
+
+        <ImageView
+            android:id="@+id/cat3View"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:contentDescription="@null"
+            android:padding="-20dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cat3" />
+
+        <ImageView
+            android:id="@+id/cat4View"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:contentDescription="@null"
+            android:padding="-20dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cat4" />
+
+        <ImageView
+            android:id="@+id/cat5View"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:contentDescription="@null"
+            android:padding="-20dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cat5" />
+
+        <ImageView
+            android:id="@+id/cat6View"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:contentDescription="@null"
+            android:padding="-20dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cat6" />
+
+    </GridLayout>
+
+    <TextView
+        android:id="@+id/btnContinue"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/bg_white_rounded"
+        android:gravity="center"
+        android:text="Продолжить"
+        android:textColor="@color/mm_purple"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

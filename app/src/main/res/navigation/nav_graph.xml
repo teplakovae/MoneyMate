@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.splash.SplashFragment"
+        android:label="SplashFragment">
+
+        <action
+            android:id="@+id/action_splashFragment_to_roleSelectionFragment"
+            app:destination="@id/roleSelectionFragment" />
+
+        <action
+            android:id="@+id/action_splashFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+
+        <action
+            android:id="@+id/action_splashFragment_to_parentChildrenFragment"
+            app:destination="@id/parentChildrenFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/roleSelectionFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.role.RoleSelectionFragment"
+        android:label="RoleSelectionFragment">
+
+        <action
+            android:id="@+id/action_roleSelectionFragment_to_registrationFragment"
+            app:destination="@id/registrationFragment" />
+
+        <action
+            android:id="@+id/action_roleSelectionFragment_to_parentRegistrationFragment"
+            app:destination="@id/parentRegistrationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registrationFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.registration.RegistrationFragment"
+        android:label="RegistrationFragment">
+
+        <action
+            android:id="@+id/action_registrationFragment_to_chooseCatFragment"
+            app:destination="@id/chooseCatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/parentRegistrationFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.parentregistration.ParentRegistrationFragment"
+        android:label="ParentRegistrationFragment">
+
+        <action
+            android:id="@+id/action_parentRegistrationFragment_to_parentChildrenFragment"
+            app:destination="@id/parentChildrenFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/parentChildrenFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.parentchildren.ParentChildrenFragment"
+        android:label="ParentChildrenFragment">
+
+        <action
+            android:id="@+id/action_parentChildrenFragment_to_connectChildFragment"
+            app:destination="@id/connectChildFragment" />
+
+        <action
+            android:id="@+id/action_parentChildrenFragment_to_parentChildDetailsFragment"
+            app:destination="@id/parentChildDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/parentChildDetailsFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.parentchilddetails.ParentChildDetailsFragment"
+        android:label="ParentChildDetailsFragment">
+
+        <action
+            android:id="@+id/action_parentChildDetailsFragment_to_activityFragment"
+            app:destination="@id/activityFragment" />
+
+        <action
+            android:id="@+id/action_parentChildDetailsFragment_to_statsFragment"
+            app:destination="@id/statsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/connectChildFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.connectchild.ConnectChildFragment"
+        android:label="ConnectChildFragment" />
+
+    <fragment
+        android:id="@+id/chooseCatFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.choosecat.ChooseCatFragment"
+        android:label="ChooseCatFragment">
+
+        <action
+            android:id="@+id/action_chooseCatFragment_to_registrationSuccessFragment"
+            app:destination="@id/registrationSuccessFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registrationSuccessFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.success.RegistrationSuccessFragment"
+        android:label="RegistrationSuccessFragment">
+
+        <action
+            android:id="@+id/action_registrationSuccessFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.home.HomeFragment"
+        android:label="HomeFragment">
+
+        <action
+            android:id="@+id/action_homeFragment_to_boxesFragment"
+            app:destination="@id/boxesFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_adviceHistoryFragment"
+            app:destination="@id/adviceHistoryFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.profile.ProfileFragment"
+        android:label="ProfileFragment">
+
+        <action
+            android:id="@+id/action_profileFragment_to_activityFragment"
+            app:destination="@id/activityFragment" />
+
+        <action
+            android:id="@+id/action_profileFragment_to_goalsFragment"
+            app:destination="@id/goalsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/activityFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.activity.ActivityFragment"
+        android:label="ActivityFragment">
+
+    <action
+        android:id="@+id/action_activityFragment_to_statsFragment"
+        app:destination="@id/statsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.stats.StatsFragment"
+        android:label="StatsFragment" />
+
+
+    <fragment
+        android:id="@+id/goalsFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.goals.GoalsFragment"
+        android:label="GoalsFragment" />
+
+    <fragment
+        android:id="@+id/adviceHistoryFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.advicehistory.AdviceHistoryFragment"
+        android:label="AdviceHistoryFragment" />
+
+    <fragment
+        android:id="@+id/boxesFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.boxes.BoxesFragment"
+        android:label="BoxesFragment">
+
+        <action
+            android:id="@+id/action_boxesFragment_to_createBoxFragment"
+            app:destination="@id/createBoxFragment" />
+
+        <action
+            android:id="@+id/action_boxesFragment_to_boxDetailsFragment"
+            app:destination="@id/boxDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createBoxFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.createbox.CreateBoxFragment"
+        android:label="CreateBoxFragment" />
+
+    <fragment
+        android:id="@+id/boxDetailsFragment"
+        android:name="com.lenolium.kidfinanceapp.ui.boxdetails.BoxDetailsFragment"
+        android:label="BoxDetailsFragment" />
+
+</navigation>

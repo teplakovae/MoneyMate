@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mm_purple"
+    tools:context=".ui.registration.RegistrationFragment">
+
+    <View
+        android:id="@+id/topCircle"
+        android:layout_width="900dp"
+        android:layout_height="550dp"
+        android:background="@drawable/bg_yellow_circle"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:translationY="-340dp" />
+
+    <View
+        android:id="@+id/bottomCircle"
+        android:layout_width="900dp"
+        android:layout_height="760dp"
+        android:background="@drawable/bg_yellow_circle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:translationY="260dp" />
+
+    <TextView
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:text="←"
+        android:textColor="@color/mm_purple"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Money&#10;Mate"
+        android:textAlignment="center"
+        android:textColor="@color/mm_purple"
+        android:textSize="50sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="42dp" />
+
+    <ImageView
+        android:id="@+id/ivCat"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:src="@drawable/cat_registration"
+        android:scaleType="fitCenter"
+        app:layout_constraintTop_toBottomOf="@id/tvLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="70dp"
+        android:translationX="80dp" />
+
+    <TextView
+        android:id="@+id/tvRegistration"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="26dp"
+        android:layout_marginEnd="26dp"
+        android:layout_marginTop="-3dp"
+        android:text="Регистрация"
+        android:textColor="@color/mm_purple"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/ivCat"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bg_rounded_input"
+        android:hint="Имя"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:textColor="#2F2F2F"
+        android:textColorHint="#9E9E9E"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/tvRegistration"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/etAge"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/bg_rounded_input"
+        android:hint="Возраст"
+        android:inputType="number"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:textColor="#2F2F2F"
+        android:textColorHint="#9E9E9E"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/etName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/btnContinue"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="84dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/bg_rounded_input"
+        android:gravity="center"
+        android:text="Продолжить"
+        android:textColor="@color/mm_purple"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etAge" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

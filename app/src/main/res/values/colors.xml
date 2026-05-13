@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mm_yellow">#FAFFBA</color>
+    <color name="mm_purple">#949CFF</color>
+    <color name="mm_light_gray">#E7E7E7</color>
+    <color name="mm_gray_stroke">#9B9B9B</color>
+    <color name="mm_text_hint">#9E9E9E</color>
+    <color name="mm_dark">#2F2F2F</color>
+</resources>
